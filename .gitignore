@@ -1,0 +1,49 @@
+## Ignore Visual Studio temporary files and build artifacts
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.sln.docstates
+*.resharper
+*.bak
+*.ncb
+*.log
+*.cache
+*.pdb
+*.obj
+*.scc
+*.vspscc
+*.vssscc
+*.tmp
+*.csproj.user
+*.vcxproj.user
+*.filters
+*.pidb
+*.dbmdl
+*.tlog
+*.lastbuildstate
+*.VC.db
+*.VC.VC.opendb
+*.VC.VC.ide.db
+*.VC.VC.opendb
+*.VC.VC.VC.opendb
+*.VC.VC.VC.ide.db
+*.VC.VC.VC.VC.opendb
+
+## Ignore NuGet packages
+packages/
+*.nupkg
+
+## Ignore Rider/JetBrains specific files
+.idea/
+*.sln.iml
+
+## Ignore ReSharper files
+_ReSharper.*/
+
+## Ignore test results
+TestResults/
+
+## Ignore generated code
+GeneratedCode/

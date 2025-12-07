@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HighAgent.Api/HighAgent.Api.csproj" />
+  <Project Path="HighAgent.Application/HighAgent.Application.csproj" />
+  <Project Path="HighAgent.Domain/HighAgent.Domain.csproj" />
+  <Project Path="HighAgent.Infrastructure/HighAgent.Infrastructure.csproj" />
+</Solution>

@@ -1,0 +1,6 @@
+@HighAgent.Api_HostAddress = http://localhost:5110
+
+GET {{HighAgent.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
